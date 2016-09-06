@@ -20,7 +20,7 @@ Name | Description
 --- | --- 
 [Caddy](https://github.com/mholt/caddy/wiki/QUIC) | Go-based server that uses quic-go for QUIC support
 [quic-go](https://github.com/lucas-clemente/quic-go) | Example server
-[Toy server](https://www.chromium.org/quic/playing-with-quic) 
+[Toy server](https://www.chromium.org/quic/playing-with-quic) | Toy server available in the Chromium sources
 
 # Tools
 Name | Description 
