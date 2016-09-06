@@ -2,11 +2,11 @@
 
 # Libraries
 Name | Language | QUIC version(s) |Description 
---- | --- | --- 
-[goquic](https://github.com/devsisters/goquic) | Go |  |Go wrapper around libquic.
-[libquic](https://github.com/devsisters/libquic) | C++ | | Library extracted from the Chromium sources.
-[proto-quic](https://github.com/google/proto-quic) | C++ | |  Library extracted from the Chromium sources.
-[quic-go](https://github.com/lucas-clemente/quic-go) | Go | | Go server library
+--- | --- | --- | --- 
+[goquic](https://github.com/devsisters/goquic) | Go | 25 - 34 |Go wrapper around libquic.
+[libquic](https://github.com/devsisters/libquic) | C++ |25 - 34 | Library extracted from the Chromium sources.
+[proto-quic](https://github.com/google/proto-quic) | C++ | 25 - 34|  Library extracted from the Chromium sources.
+[quic-go](https://github.com/lucas-clemente/quic-go) | Go | 30 -32 | Go server library
 
 # Clients
 Name | Description 
